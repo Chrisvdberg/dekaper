@@ -116,7 +116,6 @@ h1,h2,h3{font-weight:600;line-height:1.08;letter-spacing:-.012em;text-wrap:balan
   .tekst figure.small figcaption{margin-top:.4rem}
 }
 .zoom{display:block;cursor:zoom-in}
-.mail{font-size:1.4rem}
 
 /* vorige en volgende */
 .verder{max-width:56rem;margin:4rem auto 0;padding:0 max(4vw,1rem);display:grid;grid-template-columns:1fr 1fr;gap:1rem}

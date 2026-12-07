@@ -13,8 +13,4 @@
     lb.addEventListener('click', e => { if (e.target !== im) lb.close(); });
     lb.addEventListener('close', () => { im.removeAttribute('src'); });
   }
-  document.querySelectorAll('a.m[data-u]').forEach(a => {
-    const m = a.dataset.u + '@' + a.dataset.d;
-    a.href = 'mailto:' + m; a.textContent = m;
-  });
 })();
